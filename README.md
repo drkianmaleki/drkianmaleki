@@ -22,6 +22,9 @@ My work sits at the intersection of **AI safety, machine learning, scientific co
 
 ## Selected projects
 
+### Reasoning Trace Experiments
+A block-level resampling study of where a reasoning model's answer takes shape: the chain of thought is cut at chosen block boundaries and completed 25 times each, with an LLM judge labeling the completions and the design registered before sampling.
+
 ### Decided Mid-Thought  
 A pre-registered causal study of chain-of-thought faithfulness in a reasoning model: prefix interventions and 500 resampled continuations test whether visible reasoning reveals when the final answer becomes determined.
 
