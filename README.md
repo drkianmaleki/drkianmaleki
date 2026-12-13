@@ -1,70 +1,25 @@
+# Hi, I'm Kian Maleki, PhD
 
-# Hi, I’m Kian Maleki, PhD
+**Data Scientist · Fraud & Risk Modeling · Machine Learning · PhD in Physics**
 
-I’m a **PhD physicist turned AI-safety researcher and ML builder** who enjoys turning mathematical ideas into useful, testable, and well-documented software.
+I'm a data scientist who builds fraud and risk models end to end: SQL that brings raw records into one modeling dataset, feature pipelines in Python, and classifiers such as logistic regression, random forest and XGBoost, checked with out-of-time validation and probability calibration and explained with SHAP.
 
-My work sits at the intersection of **AI safety, machine learning, scientific computing, document intelligence, retrieval-augmented generation, and model evaluation**. I like building systems that are not only accurate, but also interpretable, reproducible, and useful in real-world workflows.
-
----
-
-## What I build
-
-*I build intelligent systems with math in the engine room and usability on the dashboard.* 
-
-- **AI-safety experiments** probing chain-of-thought faithfulness and reasoning-model behavior  
-- **AI and machine learning systems** for classification, prediction, and evaluation  
-- **RAG and document intelligence tools** for extracting, searching, and reasoning over complex documents  
-- **Model-evaluation frameworks** that go beyond single-number metrics  
-- **Scientific computing projects** inspired by physics, optimization, and numerical modeling  
-- **Portfolio-ready software** with clean structure, documentation, and practical demos  
-
----
+Before that, I earned a PhD in physics at the University of Iowa. For seven years I built statistical models and simulations and fit them to noisy experimental data with maximum likelihood estimation, Bayesian inference, Monte Carlo simulation and bootstrap resampling. I care about quantifying uncertainty, finding where a model can fail, and explaining results to the people who act on them.
 
 ## Selected projects
 
-### Reasoning Trace Experiments
-A block-level resampling study of where a reasoning model's answer takes shape: the chain of thought is cut at chosen block boundaries and completed 25 times each, with an LLM judge labeling the completions and the design registered before sampling.
+- [Ambiguity Range Framework](https://github.com/drkianmaleki/ambiguity-framework): classifier diagnostics for errors near the decision threshold that AUC can hide.
+- [Sequence Acceleration Benchmark](https://github.com/drkianmaleki/sequence-acceleration-benchmark): a reproducible benchmark of learning-curve forecasting methods for gradient boosting.
+- [Decided Mid-Thought](https://github.com/drkianmaleki/decided-mid-thought) and [Reasoning Trace Experiments](https://github.com/drkianmaleki/reasoning-trace-experiments): pre-registered studies of reasoning models.
+- [MLOps pipeline](https://github.com/drkianmaleki/Heart-Disease-Prediction): DVC versioning, MLflow model registry, CI performance gates and Evidently drift monitoring.
+- [PharmaDoc-AI](https://github.com/drkianmaleki/PharmaDoc-AI): a RAG chatbot for pharmaceutical documents with source-traceable answers, built in a Pfizer-sponsored externship.
+- [PDF Document Intelligence Extractor](https://github.com/drkianmaleki/PDF-Document-Intelligence-Extractor): structured extraction from the PDF text layer.
 
-### Decided Mid-Thought  
-A pre-registered causal study of chain-of-thought faithfulness in a reasoning model: prefix interventions and 500 resampled continuations test whether visible reasoning reveals when the final answer becomes determined.
+## Publications
 
-### PharmaDoc-AI  
-A document-intelligence and RAG system for pharmaceutical-style documents, combining extraction, retrieval, OCR-aware workflows, and chatbot-style interaction.
-
-### Ambiguity Framework  
-A classifier-evaluation framework that studies ambiguity across decision thresholds instead of relying on one fixed threshold.
-
-### Sequence Acceleration Benchmark  
-A research-style benchmark exploring convergence acceleration and finite-horizon learning-curve prediction for gradient boosting models.
-
----
-
-## Current focus
-
-I am currently focused on:
-
-- Empirical AI safety: chain-of-thought faithfulness and reasoning-model evaluation  
-- Retrieval-augmented generation  
-- Document AI and OCR robustness  
-- Applied machine learning systems  
-- AI agents and tool-using workflows  
-- Model reliability, evaluation, and uncertainty  
-- Turning research ideas into clean, reusable software  
-
----
-
-## Background
-
-Before moving deeply into AI and machine learning, I worked in theoretical and computational physics, including quantum materials, molecular transport, open quantum systems, and numerical modeling.
-
-That background shapes how I approach AI: I care about mechanisms, assumptions, failure modes, and whether a model actually behaves the way we think it does. That last question is now the center of my AI-safety research.
-
----
+- *Crystal fields, exchange and dipolar interactions, and noncollinear magnons of erbium oxide.* Physical Review B 112, 064434 (2025).
+- *A General and Modular Approach to Solid-State Integration of Zero-Dimensional Quantum Systems.* Nano Letters 25, 13787–13794 (2025).
 
 ## Connect
 
-- Website: https://drkianmaleki.com  
-- LinkedIn: https://www.linkedin.com/in/kian-maleki-phd  
-- ORCID: https://orcid.org/0000-0002-0317-8766
-
- 
+[Website](https://drkianmaleki.com) · [LinkedIn](https://www.linkedin.com/in/kian-maleki-phd) · [kian@drkianmaleki.com](mailto:kian@drkianmaleki.com)
