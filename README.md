@@ -9,11 +9,14 @@ Before that, I earned a PhD in physics at the University of Iowa. For seven year
 ## Selected projects
 
 - [Ambiguity Range Framework](https://github.com/drkianmaleki/ambiguity-framework): classifier diagnostics for errors near the decision threshold that AUC can hide.
+- [Finding a Hidden Subgroup from the Local Shape of Residuals](https://github.com/drkianmaleki/finding-hidden-local-residual): a simulation study of whether the shape of a model's residuals inside small regions of the feature space can reveal a subgroup the model cannot see.
 - [Sequence Acceleration Benchmark](https://github.com/drkianmaleki/sequence-acceleration-benchmark): a reproducible benchmark of learning-curve forecasting methods for gradient boosting.
 - [Decided Mid-Thought](https://github.com/drkianmaleki/decided-mid-thought) and [Reasoning Trace Experiments](https://github.com/drkianmaleki/reasoning-trace-experiments): pre-registered studies of reasoning models.
 - [MLOps pipeline](https://github.com/drkianmaleki/Heart-Disease-Prediction): DVC versioning, MLflow model registry, CI performance gates and Evidently drift monitoring.
 - [PharmaDoc-AI](https://github.com/drkianmaleki/PharmaDoc-AI): a RAG chatbot for pharmaceutical documents with source-traceable answers, built in a Pfizer-sponsored externship.
 - [PDF Document Intelligence Extractor](https://github.com/drkianmaleki/PDF-Document-Intelligence-Extractor): structured extraction from the PDF text layer.
+- [OCR Render Verify](https://github.com/drkianmaleki/ocr-render-verify): a research prototype that checks OCR output against the page image by rendering the claimed text and comparing pixels.
+- [Bank and Credit Card Tracker](https://github.com/drkianmaleki/bank-and-credit-card-tracker): a Google Apps Script application that helps one household keep track of several credit cards and bank accounts in a single Google Sheet, together with the test system that makes it safe to change.
 
 ## Publications
 
