@@ -1,10 +1,11 @@
-# Hi, I'm Kian Maleki, PhD
+# Hi, welcome to my page
 
-**Data Scientist · Fraud & Risk Modeling · Machine Learning · PhD in Physics**
+**Data Scientist | Machine Learning | Statistical Modeling | PhD in Theoretical Physics**
 
-I'm a data scientist who builds fraud and risk models end to end: SQL that brings raw records into one modeling dataset, feature pipelines in Python, and classifiers such as logistic regression, random forest and XGBoost, checked with out-of-time validation and probability calibration and explained with SHAP.
+I am a physics PhD who is making the transition into industry. This GitHub account contains all the projects that I did after my PhD as part of my transition. Apart from coding and physics, I do enjoy math, probability and statistics. If you have a question about any of the repos, feel free to ask me.
 
-Before that, I earned a PhD in physics at the University of Iowa. For seven years I built statistical models and simulations and fit them to noisy experimental data with maximum likelihood estimation, Bayesian inference, Monte Carlo simulation and bootstrap resampling. I care about quantifying uncertainty, finding where a model can fail, and explaining results to the people who act on them.
+Cheers,
+Kian Maleki, PhD
 
 ## Selected projects
 
